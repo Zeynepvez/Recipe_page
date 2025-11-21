@@ -3,46 +3,97 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
+    min-height: 100vh;
+    flex-direction: column;
+
 }
 
 .box {
     background-color: white;
-    width: 400px;
-    height: 500px;
+    width: 600px;
+    margin: 50px;
     border-radius: 20px;
     text-align: left;
     padding: 20px;
 }
 
-
+.attribution {
+    margin-top: 20px;
+    text-align: center;
+}
 h1 {
     font-weight: bold;
 }
 
 p {
-    font-size: 12px;
+    font-size: 14px;
 }
 h2 {
-    color: darkred;
+    color: darkmagenta;
     font-size: 15px;
 }
+
 
 .prep_time {
     font-size: 13px;
 }
-h3 {
+h3, h4 {
     color: darkgoldenrod;
     font-size: 18px;
+
+
 }
-.ingredients {
+.ingredients, .instructions  {
     font-size: 14px;
+    border-bottom: 2px solid lightgray;
+    padding-bottom: 15px;
+
 }
-h4 {
-    color: darkgoldenrod;
-    font-size: 18px;
+
+ol.instructions li::marker {
+    font-weight: bold;
+    color: darkred;
+}
+ol.instructions li {
+    margin-bottom: 12px;
+}
+ul.ingredients li {
+    margin-bottom: 10px;
+}
+.recipe-image {
+    width: 100%;
+    border-radius: 10px;
+}
+.prep {
+    background-color: lavenderblush;
+    border-radius: 10px;
+    padding: 5px 15px;
 }
 h5 {
     color: darkgoldenrod;
     font-size: 18px;
+}
+
+.nutrition table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+tr {
+    border-bottom: 1px solid lightgray;
+}
+th, td {
+    padding: 8px;
+    text-align: left;
+}
+table td:nth-child(1),
+table th:nth-child(1){
+    color:black;
+    font-weight: normal;
+}
+
+table td:nth-child(2),
+table th:nth-child(2){
+    color: sienna;
+
 }
