@@ -1,0 +1,48 @@
+body {
+    background-color: papayawhip;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.box {
+    background-color: white;
+    width: 400px;
+    height: 500px;
+    border-radius: 20px;
+    text-align: left;
+    padding: 20px;
+}
+
+
+h1 {
+    font-weight: bold;
+}
+
+p {
+    font-size: 12px;
+}
+h2 {
+    color: darkred;
+    font-size: 15px;
+}
+
+.prep_time {
+    font-size: 13px;
+}
+h3 {
+    color: darkgoldenrod;
+    font-size: 18px;
+}
+.ingredients {
+    font-size: 14px;
+}
+h4 {
+    color: darkgoldenrod;
+    font-size: 18px;
+}
+h5 {
+    color: darkgoldenrod;
+    font-size: 18px;
+}
